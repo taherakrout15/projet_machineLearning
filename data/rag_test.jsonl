@@ -1,0 +1,16 @@
+{"question": "Ma banque me demande mon code PIN par SMS, est-ce normal ?", "document": "phishing_bancaire.md"}
+{"question": "Je dois payer 2 DT de frais de douane pour un colis, c'est une arnaque ?", "document": "faux_colis.md"}
+{"question": "J'ai gagné un iPhone sans avoir participé à un concours", "document": "fausse_loterie.md"}
+{"question": "On me propose 150 DT par jour pour liker des vidéos", "document": "arnaque_emploi.md"}
+{"question": "Mon fils m'écrit depuis un nouveau numéro et me demande de l'argent", "document": "usurpation_proche.md"}
+{"question": "Comment savoir si un lien est le vrai site de la poste ?", "document": "verifier_lien.md"}
+{"question": "J'ai donné mon numéro de carte, que dois-je faire maintenant ?", "document": "que_faire_victime.md"}
+{"question": "Comment signaler un numéro frauduleux ?", "document": "signaler.md"}
+{"question": "Est-ce que je peux cliquer sur un lien bit.ly ?", "document": "verifier_lien.md"}
+{"question": "Un placement crypto promet de doubler mon argent en 48h", "document": "arnaque_emploi.md"}
+{"question": "Où porter plainte après une escroquerie ?", "document": "que_faire_victime.md"}
+{"question": "Quelqu'un me demande de lui renvoyer un code reçu par erreur", "document": "usurpation_proche.md"}
+{"question": "Un SMS dit que ma carte est bloquée et qu'il faut la réactiver", "document": "phishing_bancaire.md"}
+{"question": "Faut-il répondre à l'escroc ?", "document": "signaler.md"}
+{"question": "Un livreur n'a pas pu me livrer et je dois choisir un créneau sur un lien", "document": "faux_colis.md"}
+{"question": "Les jeux des opérateurs comme Ooredoo sont-ils sur leur site officiel ?", "document": "fausse_loterie.md"}

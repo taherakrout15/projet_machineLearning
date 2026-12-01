@@ -1,0 +1,6 @@
+Latence de POST /analyser sur 20 appels — cible : TestClient (dans le même processus)
+Mode : simule  modèle : local-logreg
+  minimum :      9.9 ms
+  médiane :     15.5 ms
+  maximum :     19.6 ms
+  erreurs HTTP : 0/20

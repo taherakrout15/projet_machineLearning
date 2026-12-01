@@ -1,0 +1,16 @@
+Comparaison A=local-logreg  vs  B=local-nb  (mode simule, seuil 0.4, 32 exemples)
+Variable changée : le modèle uniquement (mêmes données, mêmes règles, même seuil).
+
+   id  attendue           A                  B                 
+    2  legitime           legitime ✓         phishing_bancaire ✗
+   22  hors_sujet         hors_sujet ✓       arnaque_emploi ✗  
+   23  hors_sujet         hors_sujet ✓       legitime ✗        
+   24  hors_sujet         hors_sujet ✓       usurpation_proche ✗
+
+  Catégorie juste : A = 28/32   B = 24/32
+  Écart : +4 exemples en faveur de A (B gagne 0 exemples, B perd 4 exemples)
+
+  Décisions au seuil 0.4 :
+    A : 21 justes, 0 erreurs automatiques, 11 revues
+    B : 23 justes, 6 erreurs automatiques, 3 revues
+    Écart d'erreurs automatiques : +6 exemples (B par rapport à A)

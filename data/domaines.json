@@ -1,0 +1,5 @@
+{
+  "officiels": ["poste.tn", "rapidposte.poste.tn", "biat.com.tn", "stb.com.tn", "attijaribank.com.tn", "bh.com.tn", "uib.com.tn", "amenbank.com.tn", "banquezitouna.com", "ooredoo.tn", "orange.tn", "tunisietelecom.tn", "aramex.com", "dhl.com", "jumia.com.tn", "d17.tn"],
+  "malveillants_connus": ["poste-tn-colis.com", "biat-securite.net", "stb-verif.com", "ooredoo-cadeau.com", "aramex-livraison.info"],
+  "marques": ["biat", "stb", "attijari", "bh", "uib", "amen", "zitouna", "banque", "bank", "visa", "d17", "e-dinar", "edinar", "poste", "aramex", "dhl", "ups", "fedex", "ooredoo", "orange", "tunisie telecom", "colis", "livraison"]
+}

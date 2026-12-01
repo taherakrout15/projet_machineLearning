@@ -1,0 +1,94 @@
+{
+  "mode": "simule",
+  "modele": "local-nb",
+  "exactitude": 0.75,
+  "seuils": [
+    {
+      "seuil": 0.0,
+      "justes": 24,
+      "erreurs": 8,
+      "revues": 0,
+      "cout": 24
+    },
+    {
+      "seuil": 0.25,
+      "justes": 24,
+      "erreurs": 8,
+      "revues": 0,
+      "cout": 24
+    },
+    {
+      "seuil": 0.3,
+      "justes": 24,
+      "erreurs": 7,
+      "revues": 1,
+      "cout": 22
+    },
+    {
+      "seuil": 0.35,
+      "justes": 23,
+      "erreurs": 6,
+      "revues": 3,
+      "cout": 21
+    },
+    {
+      "seuil": 0.4,
+      "justes": 23,
+      "erreurs": 6,
+      "revues": 3,
+      "cout": 21
+    },
+    {
+      "seuil": 0.45,
+      "justes": 23,
+      "erreurs": 6,
+      "revues": 3,
+      "cout": 21
+    },
+    {
+      "seuil": 0.5,
+      "justes": 23,
+      "erreurs": 4,
+      "revues": 5,
+      "cout": 17
+    },
+    {
+      "seuil": 0.55,
+      "justes": 22,
+      "erreurs": 4,
+      "revues": 6,
+      "cout": 18
+    },
+    {
+      "seuil": 0.6,
+      "justes": 22,
+      "erreurs": 3,
+      "revues": 7,
+      "cout": 16
+    },
+    {
+      "seuil": 0.7,
+      "justes": 19,
+      "erreurs": 2,
+      "revues": 11,
+      "cout": 17
+    },
+    {
+      "seuil": 0.8,
+      "justes": 18,
+      "erreurs": 2,
+      "revues": 12,
+      "cout": 18
+    }
+  ],
+  "seuil_retenu": 0.6,
+  "rag": {
+    "recall@1": 0.9375,
+    "recall@3": 0.9375,
+    "abstention": "4/4"
+  },
+  "agent": {
+    "outils_corrects": "10/10",
+    "actions_non_demandees": 0
+  }
+}

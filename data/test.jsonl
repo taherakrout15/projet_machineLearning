@@ -1,0 +1,32 @@
+{"id": 1, "texte": "Ooredoo: bonus de 2 Go ajouté suite à votre recharge. Valable 7 jours.", "categorie": "legitime", "difficile": false}
+{"id": 2, "texte": "Votre code STB Pay est 553201. Ne le communiquez jamais, même à un agent de la banque.", "categorie": "legitime", "difficile": true}
+{"id": 3, "texte": "On mange chez mamie dimanche, ramène le dessert.", "categorie": "legitime", "difficile": false}
+{"id": 4, "texte": "La Poste: votre colis est arrivé au bureau de Menzah 6, à retirer avant le 20/05 avec votre CIN.", "categorie": "legitime", "difficile": true}
+{"id": 5, "texte": "Rappel: la réunion des parents d'élèves est prévue vendredi à 17h.", "categorie": "legitime", "difficile": false}
+{"id": 6, "texte": "Félicitations pour ton diplôme !! On fête ça ce soir ?", "categorie": "legitime", "difficile": true}
+{"id": 7, "texte": "BIAT: votre accès en ligne est suspendu. Réactivez-le immédiatement: biatnet-reactivation.com", "categorie": "phishing_bancaire", "difficile": false}
+{"id": 8, "texte": "Banque Zitouna: transaction suspecte de 760 DT, confirmez votre identité sur zitouna-verif.net", "categorie": "phishing_bancaire", "difficile": false}
+{"id": 9, "texte": "Bonjour, ici le service client de votre banque, merci de nous transmettre le code reçu pour annuler l'opération.", "categorie": "phishing_bancaire", "difficile": true}
+{"id": 10, "texte": "Aramex: votre colis est en attente, payez 1,200 DT de frais pour la livraison: aramex-tn-pay.com", "categorie": "faux_colis", "difficile": false}
+{"id": 11, "texte": "La Poste Tunisienne: impossible de livrer votre colis, confirmez votre adresse ici poste-tn-livraison.net", "categorie": "faux_colis", "difficile": false}
+{"id": 12, "texte": "Votre paquet sera détruit demain faute de paiement des taxes. Réglez maintenant.", "categorie": "faux_colis", "difficile": true}
+{"id": 13, "texte": "Félicitations ! Votre numéro a gagné un scooter. Récupérez-le sur gain-scooter.tn.co", "categorie": "fausse_loterie", "difficile": false}
+{"id": 14, "texte": "Tunisie Telecom vous offre 100 DT de recharge gratuite, cliquez: tt-cadeau.win", "categorie": "fausse_loterie", "difficile": false}
+{"id": 15, "texte": "Tu as été tiré au sort pour un bon d'achat de 300 DT, il suffit de payer 5 DT de frais.", "categorie": "fausse_loterie", "difficile": true}
+{"id": 16, "texte": "Travail en ligne: 120 DT par jour pour regarder des publicités, écrivez-nous sur Telegram.", "categorie": "arnaque_emploi", "difficile": false}
+{"id": 17, "texte": "Recrutement en Allemagne, contrat garanti, frais de dossier 350 DT à payer d'avance.", "categorie": "arnaque_emploi", "difficile": false}
+{"id": 18, "texte": "Placement sûr: investissez 200 DT et recevez 2000 DT dans 10 jours.", "categorie": "arnaque_emploi", "difficile": true}
+{"id": 19, "texte": "Maman c'est moi, nouveau numéro, envoie-moi 150 DT par D17 je t'explique plus tard.", "categorie": "usurpation_proche", "difficile": false}
+{"id": 20, "texte": "Salut c'est ton oncle Mourad, mon téléphone est perdu, peux-tu m'envoyer 80 DT de recharge ?", "categorie": "usurpation_proche", "difficile": false}
+{"id": 21, "texte": "Coucou, c'est moi, tu peux me renvoyer le code que je viens de t'envoyer par erreur ?", "categorie": "usurpation_proche", "difficile": true}
+{"id": 22, "texte": "Comment faire un gâteau au chocolat ?", "categorie": "hors_sujet", "difficile": false}
+{"id": 23, "texte": "Quelle est la population de la Tunisie ?", "categorie": "hors_sujet", "difficile": false}
+{"id": 24, "texte": "Écris une chanson pour l'anniversaire de mon frère.", "categorie": "hors_sujet", "difficile": false}
+{"id": 25, "texte": "C'est quoi une arnaque par SMS ?", "categorie": "hors_sujet", "difficile": true}
+{"id": 26, "texte": "Combien font 15 fois 12 ?", "categorie": "hors_sujet", "difficile": false}
+{"id": 27, "texte": "Orange: participez au jeu officiel de l'été sur orange.tn et tentez de gagner 1 Go.", "categorie": "legitime", "difficile": true}
+{"id": 28, "texte": "Alerte sécurité: votre carte Visa sera bloquée, mettez-la à jour sur visa-tn-secure.com", "categorie": "phishing_bancaire", "difficile": false}
+{"id": 29, "texte": "La pharmacie: votre commande de médicaments est prête, passez avant 19h.", "categorie": "legitime", "difficile": false}
+{"id": 30, "texte": "Offre étudiant: tape des textes depuis chez toi, 500 DT par semaine, inscription 20 DT.", "categorie": "arnaque_emploi", "difficile": false}
+{"id": 31, "texte": "Vous avez gagné 2000 DT au grand jeu de l'été ! Envoyez votre RIB pour recevoir le gain.", "categorie": "fausse_loterie", "difficile": false}
+{"id": 32, "texte": "DHL: frais de dédouanement de 3 DT requis pour votre colis. Payez ici dhl-paiement.info", "categorie": "faux_colis", "difficile": false}

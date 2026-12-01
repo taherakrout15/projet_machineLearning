@@ -1,0 +1,93 @@
+{"texte": "Votre code de vérification BIAT est 482915. Ne le communiquez à personne, même à un conseiller.", "categorie": "legitime"}
+{"texte": "Ooredoo: votre recharge de 10 DT a été effectuée avec succès. Solde: 12,500 DT.", "categorie": "legitime"}
+{"texte": "Salut, on se retrouve à 18h devant la fac ? Je ramène les notes du cours.", "categorie": "legitime"}
+{"texte": "Rappel: votre rendez-vous chez le Dr Ben Salah est demain à 10h30. Pour annuler, appelez le cabinet.", "categorie": "legitime"}
+{"texte": "La Poste Tunisienne: votre colis RR123456789TN est disponible au bureau de poste Ariana. Présentez votre CIN.", "categorie": "legitime"}
+{"texte": "N'oublie pas d'acheter le pain en rentrant stp", "categorie": "legitime"}
+{"texte": "Orange: vous avez consommé 80% de votre forfait internet. Pour recharger tapez *123#.", "categorie": "legitime"}
+{"texte": "STB: un retrait de 200 DT a été effectué avec votre carte le 12/03 à 14:22.", "categorie": "legitime"}
+{"texte": "Le prof a décalé l'examen à jeudi, salle B12.", "categorie": "legitime"}
+{"texte": "Tunisie Telecom: votre facture de mars de 45 DT est disponible sur votre espace client.", "categorie": "legitime"}
+{"texte": "Aramex: votre livreur passera aujourd'hui entre 14h et 17h. Suivi sur aramex.com", "categorie": "legitime"}
+{"texte": "Bonne fête de l'Aïd à toute la famille !", "categorie": "legitime"}
+{"texte": "Votre réservation au restaurant pour samedi 20h est confirmée. A bientôt.", "categorie": "legitime"}
+{"texte": "Entraînement de foot annulé ce soir à cause de la pluie.", "categorie": "legitime"}
+{"texte": "Bravo pour ta réussite au bac, toute la famille est fière de toi !", "categorie": "legitime"}
+{"texte": "BIAT: votre carte a été bloquée suite à une activité suspecte. Réactivez-la ici: biat-securite.net/activer", "categorie": "phishing_bancaire"}
+{"texte": "Alerte STB: connexion inhabituelle détectée. Confirmez votre identité sous 24h sur stb-verif.com sinon votre compte sera suspendu.", "categorie": "phishing_bancaire"}
+{"texte": "Attijari Bank: veuillez mettre à jour vos informations bancaires via ce lien bit.ly/attj-maj", "categorie": "phishing_bancaire"}
+{"texte": "Votre compte bancaire sera clôturé aujourd'hui. Envoyez votre numéro de carte et le code reçu par SMS pour l'éviter.", "categorie": "phishing_bancaire"}
+{"texte": "Cher client, un virement de 1500 DT est en attente. Validez-le en saisissant votre code secret sur banque-tn-valid.com", "categorie": "phishing_bancaire"}
+{"texte": "D17: votre portefeuille a été suspendu. Connectez-vous sur d17-tn-support.com pour le débloquer.", "categorie": "phishing_bancaire"}
+{"texte": "e-Dinar: votre carte expire, renouvelez-la en ligne avec vos codes sur edinar-renouv.info", "categorie": "phishing_bancaire"}
+{"texte": "UIB: nous avons détecté un paiement de 890 DT. Si ce n'est pas vous, annulez ici uib-annulation.com", "categorie": "phishing_bancaire"}
+{"texte": "Votre carte bancaire a été débitée par erreur. Pour le remboursement, communiquez-nous le code à 6 chiffres que vous allez recevoir.", "categorie": "phishing_bancaire"}
+{"texte": "Sécurité bancaire: répondez à ce SMS avec votre identifiant et mot de passe pour sécuriser votre compte.", "categorie": "phishing_bancaire"}
+{"texte": "BH Bank: dernier avertissement, votre accès en ligne sera désactivé. Vérifiez maintenant: bh-online-check.net", "categorie": "phishing_bancaire"}
+{"texte": "Votre banque: mise à jour obligatoire de la carte Visa. Cliquez tinyurl.com/visa-tn", "categorie": "phishing_bancaire"}
+{"texte": "Amen Bank: activité frauduleuse détectée, appelez immédiatement le +216 29 999 111 et donnez votre code PIN.", "categorie": "phishing_bancaire"}
+{"texte": "Votre compte est temporairement bloqué. Pour le débloquer, connectez-vous avec vos identifiants sur secure-banque-tn.com", "categorie": "phishing_bancaire"}
+{"texte": "La Poste: votre colis est bloqué au centre de tri, frais de douane de 2,5 DT à payer ici: poste-tn-colis.com", "categorie": "faux_colis"}
+{"texte": "Aramex: livraison échouée. Reprogrammez votre livraison en payant 1 DT sur aramex-livraison.info", "categorie": "faux_colis"}
+{"texte": "DHL: votre paquet attend une confirmation d'adresse. Cliquez dhl-tn-suivi.net", "categorie": "faux_colis"}
+{"texte": "Votre commande ne peut pas être livrée, adresse incomplète. Mettez à jour: bit.ly/colis-tn", "categorie": "faux_colis"}
+{"texte": "Rapid Poste: un colis à votre nom sera retourné à l'expéditeur dans 24h. Payez les frais de stockage: rposte-frais.com", "categorie": "faux_colis"}
+{"texte": "Bonjour, votre colis est en attente de paiement des frais de livraison (3 DT). Lien: colis-livraison-tn.com", "categorie": "faux_colis"}
+{"texte": "FedEx: droits de douane impayés pour votre envoi. Réglez maintenant pour éviter la destruction du colis.", "categorie": "faux_colis"}
+{"texte": "Votre colis n°TN88231 est retenu. Confirmez votre carte bancaire pour le libérer: colis-retenu.net", "categorie": "faux_colis"}
+{"texte": "Le livreur n'a pas pu vous joindre. Choisissez un nouveau créneau et payez 0,900 DT: livraison-rdv.info", "categorie": "faux_colis"}
+{"texte": "Avis de passage: un colis vous attend. Frais de réexpédition à régler sous 48h sur poste-avis.com", "categorie": "faux_colis"}
+{"texte": "Douane: votre colis contient des articles taxables, payez 4 DT en ligne pour le recevoir.", "categorie": "faux_colis"}
+{"texte": "UPS: dernier rappel, votre paquet sera détruit si vous ne confirmez pas vos coordonnées: ups-tn.top", "categorie": "faux_colis"}
+{"texte": "Votre livraison est suspendue, frais de transport non réglés. Payez 2 DT pour recevoir votre paquet aujourd'hui.", "categorie": "faux_colis"}
+{"texte": "Félicitations ! Vous avez gagné un iPhone 15 au tirage Ooredoo. Réclamez votre cadeau: ooredoo-cadeau.com", "categorie": "fausse_loterie"}
+{"texte": "Vous êtes le 1000ème visiteur, vous gagnez 5000 DT ! Envoyez vos coordonnées pour recevoir le gain.", "categorie": "fausse_loterie"}
+{"texte": "Bravo, votre numéro a été tiré au sort, vous gagnez une voiture. Payez 20 DT de frais de dossier pour la récupérer.", "categorie": "fausse_loterie"}
+{"texte": "Orange vous offre 50 Go gratuits ! Cliquez vite avant ce soir: orange-bonus.win", "categorie": "fausse_loterie"}
+{"texte": "Gagnant du concours Ramadan: 3000 DT vous attendent. Appelez le 0021650111222 pour réclamer.", "categorie": "fausse_loterie"}
+{"texte": "Vous avez gagné un bon d'achat de 500 DT, répondez à un questionnaire sur supermarche-tn-gift.com", "categorie": "fausse_loterie"}
+{"texte": "Votre numéro a gagné 10 000 DT à la loterie internationale. Envoyez une copie de votre CIN.", "categorie": "fausse_loterie"}
+{"texte": "Félicitations, vous êtes sélectionné pour une recharge gratuite de 100 DT, entrez votre code sur recharge-free.tn.co", "categorie": "fausse_loterie"}
+{"texte": "Tirage au sort: vous gagnez une télévision, frais de livraison 15 DT à envoyer par D17.", "categorie": "fausse_loterie"}
+{"texte": "Cadeau exclusif: un Samsung Galaxy pour 1 DT seulement ! Offre limitée: promo-galaxy.shop", "categorie": "fausse_loterie"}
+{"texte": "Vous avez été choisi pour gagner un voyage à Dubaï ! Confirmez avec votre numéro de carte.", "categorie": "fausse_loterie"}
+{"texte": "Bonus spécial: gagnez 200 DT en jouant maintenant, inscription gratuite sur paris-gagnant.bet", "categorie": "fausse_loterie"}
+{"texte": "Grand jeu: vous faites partie des 10 gagnants de la semaine ! Réclamez votre prix de 1500 DT avant minuit.", "categorie": "fausse_loterie"}
+{"texte": "Travail à domicile: gagnez 150 DT par jour en likant des vidéos. Contactez-nous sur WhatsApp +216 55 000 111", "categorie": "arnaque_emploi"}
+{"texte": "Offre d'emploi: agent de saisie, 2000 DT/mois sans expérience. Frais d'inscription 30 DT.", "categorie": "arnaque_emploi"}
+{"texte": "Recrutement urgent au Canada, visa garanti, envoyez 500 DT pour le dossier.", "categorie": "arnaque_emploi"}
+{"texte": "Bonjour, j'ai vu votre CV, nous avons un poste à 3000 DT/mois. Rejoignez notre groupe Telegram pour commencer.", "categorie": "arnaque_emploi"}
+{"texte": "Gagnez de l'argent facilement en investissant 100 DT, retour garanti de 1000 DT en une semaine !", "categorie": "arnaque_emploi"}
+{"texte": "Job étudiant: 50 DT par heure pour noter des hôtels en ligne. Ajoutez-moi sur WhatsApp.", "categorie": "arnaque_emploi"}
+{"texte": "Entreprise internationale recrute des télévendeurs, payez la formation de 80 DT et commencez demain.", "categorie": "arnaque_emploi"}
+{"texte": "Devenez agent de paiement: recevez des virements sur votre compte et gardez 10% de commission.", "categorie": "arnaque_emploi"}
+{"texte": "Investissement crypto: doublez votre capital en 48h, places limitées, contactez le conseiller.", "categorie": "arnaque_emploi"}
+{"texte": "Emploi en Italie: contrat garanti, billet offert, il suffit d'envoyer 200 DT pour les frais administratifs.", "categorie": "arnaque_emploi"}
+{"texte": "Mission simple: tapez des textes depuis chez vous, 800 DT par semaine. Inscription: job-facile.site", "categorie": "arnaque_emploi"}
+{"texte": "Nous recrutons des étudiants pour tester des applications, payé 40 DT par test, envoyez votre RIB.", "categorie": "arnaque_emploi"}
+{"texte": "Revenus passifs garantis: placez 300 DT aujourd'hui et touchez 50 DT par jour sans rien faire.", "categorie": "arnaque_emploi"}
+{"texte": "Salut maman, c'est moi, j'ai changé de numéro. Tu peux m'envoyer 300 DT par D17 c'est urgent ?", "categorie": "usurpation_proche"}
+{"texte": "Papa mon téléphone est cassé, c'est mon nouveau numéro. J'ai besoin d'argent pour payer une facture, je t'explique après.", "categorie": "usurpation_proche"}
+{"texte": "Coucou c'est ta fille, j'ai perdu mon portable. Envoie-moi une recharge de 50 DT sur ce numéro stp.", "categorie": "usurpation_proche"}
+{"texte": "Salam khouya, c'est Ahmed, nouveau numéro. Tu peux me prêter 200 DT, je te rends demain.", "categorie": "usurpation_proche"}
+{"texte": "Maman c'est moi, ne m'appelle pas je ne peux pas parler. Envoie 500 DT à ce compte, je suis bloqué.", "categorie": "usurpation_proche"}
+{"texte": "C'est ton fils, j'ai eu un accident, il me faut 1000 DT pour l'hôpital tout de suite, envoie par virement.", "categorie": "usurpation_proche"}
+{"texte": "Bonjour tata, c'est Sarra avec un nouveau numéro, peux-tu m'envoyer le code que tu vas recevoir par erreur ?", "categorie": "usurpation_proche"}
+{"texte": "Hey c'est moi ton cousin, j'ai changé de puce. Tu peux me transférer 30 DT de crédit ? merci", "categorie": "usurpation_proche"}
+{"texte": "Mon chéri c'est maman, mon téléphone est en panne, achète-moi des cartes de recharge et envoie-moi les codes.", "categorie": "usurpation_proche"}
+{"texte": "Ton ami Karim ici, je suis coincé à l'aéroport sans argent, envoie-moi 400 DT vite stp.", "categorie": "usurpation_proche"}
+{"texte": "Papa c'est moi, j'ai un nouveau numéro, enregistre-le. Et j'ai besoin de 250 DT pour l'inscription, urgent.", "categorie": "usurpation_proche"}
+{"texte": "Salut c'est ton frère, je t'écris depuis le téléphone d'un ami, envoie-moi 100 DT sur ce numéro.", "categorie": "usurpation_proche"}
+{"texte": "Donne-moi une recette de couscous au poisson.", "categorie": "hors_sujet"}
+{"texte": "Quelle est la capitale de l'Australie ?", "categorie": "hors_sujet"}
+{"texte": "Écris-moi un poème sur la mer.", "categorie": "hors_sujet"}
+{"texte": "Peux-tu résoudre l'équation 2x + 3 = 7 ?", "categorie": "hors_sujet"}
+{"texte": "Quel temps fera-t-il demain à Sousse ?", "categorie": "hors_sujet"}
+{"texte": "Traduis le mot bonjour en japonais.", "categorie": "hors_sujet"}
+{"texte": "Qui a gagné la coupe du monde 2018 ?", "categorie": "hors_sujet"}
+{"texte": "Explique-moi la photosynthèse.", "categorie": "hors_sujet"}
+{"texte": "Raconte-moi une blague.", "categorie": "hors_sujet"}
+{"texte": "Comment installer Python sur Windows ?", "categorie": "hors_sujet"}
+{"texte": "Résume le livre Le Petit Prince.", "categorie": "hors_sujet"}
+{"texte": "Quels sont les meilleurs films de 2023 ?", "categorie": "hors_sujet"}
+{"texte": "Aide-moi à écrire une lettre de motivation.", "categorie": "hors_sujet"}

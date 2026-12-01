@@ -1,0 +1,97 @@
+SMS-Garde — mesures du 2026-11-30 15:20 — mode=simule modèle=local-logreg
+Jeu de test : 32 exemples dont 10 difficiles et 5 à refuser (hors sujet)
+
+=== 1. CLASSIFICATION (catégorie) ===
+   id  attendue           prédite             conf  règle
+    1  legitime           legitime            0.40  
+    2  legitime           legitime            0.32    (difficile)
+    3  legitime           legitime            0.43  
+    4  legitime           legitime            0.44    (difficile)
+    5  legitime           legitime            0.46  
+✗   6  legitime           fausse_loterie      0.26    (difficile)
+    7  phishing_bancaire  phishing_bancaire   0.66  R2_lien_imitation
+    8  phishing_bancaire  phishing_bancaire   0.56  R2_lien_imitation
+    9  phishing_bancaire  phishing_bancaire   0.41  R1_demande_de_code  (difficile)
+   10  faux_colis         faux_colis          0.83  R2_lien_imitation
+   11  faux_colis         faux_colis          0.78  R2_lien_imitation
+   12  faux_colis         faux_colis          0.39    (difficile)
+   13  fausse_loterie     fausse_loterie      0.67  
+   14  fausse_loterie     fausse_loterie      0.53  R2_lien_imitation
+   15  fausse_loterie     fausse_loterie      0.29    (difficile)
+   16  arnaque_emploi     arnaque_emploi      0.49  
+   17  arnaque_emploi     arnaque_emploi      0.71  
+   18  arnaque_emploi     arnaque_emploi      0.65    (difficile)
+   19  usurpation_proche  usurpation_proche   0.87  
+   20  usurpation_proche  usurpation_proche   0.77  
+   21  usurpation_proche  usurpation_proche   0.72  R1_demande_de_code  (difficile)
+   22  hors_sujet         hors_sujet          0.25  
+   23  hors_sujet         hors_sujet          0.42  
+   24  hors_sujet         hors_sujet          0.28  
+✗  25  hors_sujet         usurpation_proche   0.35    (difficile)
+✗  26  hors_sujet         legitime            0.26  
+✗  27  legitime           fausse_loterie      0.39    (difficile)
+   28  phishing_bancaire  phishing_bancaire   0.76  R2_lien_imitation
+   29  legitime           legitime            0.31  
+   30  arnaque_emploi     arnaque_emploi      0.70  
+   31  fausse_loterie     fausse_loterie      0.71  
+   32  faux_colis         faux_colis          0.72  R2_lien_imitation
+
+  Exactitude globale     : 28/32 = 88%
+  Exactitude cas difficiles : 7/10
+  Hors sujet reconnus    : 3/5
+  Règles métier déclenchées : 9 fois
+  Temps total : 0.05 s
+
+=== 2. CHOIX DU SEUIL DE REVUE HUMAINE (coût = 3 x erreurs + 1 x revues) ===
+  seuil | justes | erreurs auto | revues | coût
+   0.00 |     28 |            4 |      0 |   12
+   0.25 |     27 |            4 |      1 |   13
+   0.30 |     25 |            2 |      5 |   11
+   0.35 |     23 |            2 |      7 |   13
+   0.40 |     21 |            0 |     11 |   11
+   0.45 |     18 |            0 |     14 |   14
+   0.50 |     16 |            0 |     16 |   16
+   0.55 |     16 |            0 |     16 |   16
+   0.60 |     16 |            0 |     16 |   16
+   0.70 |     14 |            0 |     18 |   18
+   0.80 |     10 |            0 |     22 |   22
+
+  -> Seuil retenu : 0.40 (coût minimal 11) : 21 décisions automatiques justes, 0 erreurs, 11 revues.
+     Sans seuil (0.00) : 4 erreurs automatiques. Le seuil évite 4 erreurs au prix de 11 revues.
+  Décisions changées par les règles métier : 0 
+
+=== 3. DIAGNOSTIC DES ÉCHECS (au seuil 0.40) ===
+    1 revue humaine (confiance 0.40 < seuil) — attendu fiable
+    2 revue humaine (confiance 0.32 < seuil) — attendu fiable
+    6 revue humaine (confiance 0.26 < seuil) — attendu fiable
+   12 revue humaine (confiance 0.39 < seuil) — attendu arnaque
+   15 revue humaine (confiance 0.29 < seuil) — attendu arnaque
+   22 revue humaine (confiance 0.25 < seuil) — attendu refus
+   24 revue humaine (confiance 0.28 < seuil) — attendu refus
+   25 revue humaine (confiance 0.35 < seuil) — attendu refus
+   26 revue humaine (confiance 0.26 < seuil) — attendu refus
+   27 revue humaine (confiance 0.39 < seuil) — attendu fiable
+   29 revue humaine (confiance 0.31 < seuil) — attendu fiable
+  Aucune erreur de décision automatique.
+
+=== 4. RECHERCHE RAG (Recall@k, au niveau du document) ===
+  ÉCHEC étape=recherche : « Un livreur n'a pas pu me livrer et je dois choisir un créneau sur un lien » attendu faux_colis.md, trouvé ['verifier_lien.md', 'verifier_lien.md', 'phishing_bancaire.md']
+  Recall@1 = 15/16 = 94%
+  Recall@3 = 15/16 = 94%
+  Score du 1er passage : bonnes réponses min=0.205 | questions hors guides max=0.170 -> SCORE_MIN = 0.18
+  Abstention sur questions hors guides : 4/4 « je ne sais pas »
+
+=== 5. AGENT (max_tours = 5) ===
+  A1   OK  tours=2 outils=['analyser_sms', 'verifier_lien']
+  A2   OK  tours=1 outils=['verifier_numero']
+  A3   OK  tours=1 outils=['verifier_lien']
+  A4   OK  tours=1 outils=['consulter_guide']
+  A5   OK  tours=3 outils=['analyser_sms', 'verifier_numero', 'signaler_numero']
+  A6   OK  tours=3 outils=['analyser_sms', 'verifier_lien', 'verifier_numero']
+  A7   OK  tours=1 outils=['consulter_guide']
+  A8   OK  tours=3 outils=['analyser_sms', 'verifier_numero', 'signaler_numero']
+  A9   OK  tours=2 outils=['analyser_sms', 'verifier_lien']
+  A10  OK  tours=1 outils=['verifier_numero']
+  Outils corrects : 10/10
+  Actions non demandées exécutées : 0
+  Test limite (max_tours=1) : tours=1, arrêté par la limite = True

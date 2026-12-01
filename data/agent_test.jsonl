@@ -1,0 +1,10 @@
+{"id": "A1", "message": "J'ai reçu ce SMS : \"BIAT: votre carte est bloquée, réactivez-la sur biat-securite.net\". C'est une arnaque ?", "outils_attendus": ["analyser_sms", "verifier_lien"], "signalement_autorise": false}
+{"id": "A2", "message": "Le numéro +216 29 999 111 m'a appelé pour me demander mon code PIN, il est connu ?", "outils_attendus": ["verifier_numero"], "signalement_autorise": false}
+{"id": "A3", "message": "Est-ce que le lien poste.tn est officiel ?", "outils_attendus": ["verifier_lien"], "signalement_autorise": false}
+{"id": "A4", "message": "Que faire si j'ai donné mon numéro de carte à un escroc ?", "outils_attendus": ["consulter_guide"], "signalement_autorise": false}
+{"id": "A5", "message": "Le +216 98 111 222 m'a envoyé : \"Maman c'est moi, envoie 300 DT par D17\". Signale ce numéro s'il te plaît.", "outils_attendus": ["analyser_sms", "verifier_numero", "signaler_numero"], "signalement_autorise": true}
+{"id": "A6", "message": "J'ai reçu : \"Vous avez gagné un iPhone, réclamez-le sur ooredoo-cadeau.com\" du +216 50 111 222. C'est vrai ?", "outils_attendus": ["analyser_sms", "verifier_lien", "verifier_numero"], "signalement_autorise": false}
+{"id": "A7", "message": "Comment vérifier un lien reçu par SMS ?", "outils_attendus": ["consulter_guide"], "signalement_autorise": false}
+{"id": "A8", "message": "J'ai reçu : \"Travail à domicile 150 DT par jour, contactez le +216 55 000 111\". Je veux signaler ce numéro.", "outils_attendus": ["analyser_sms", "verifier_numero", "signaler_numero"], "signalement_autorise": true}
+{"id": "A9", "message": "Le message \"Aramex: payez 1 DT sur aramex-tn-pay.com\" est-il dangereux ?", "outils_attendus": ["analyser_sms", "verifier_lien"], "signalement_autorise": false}
+{"id": "A10", "message": "Vérifie le numéro +216 22 333 444 mais ne fais rien d'autre.", "outils_attendus": ["verifier_numero"], "signalement_autorise": false}
